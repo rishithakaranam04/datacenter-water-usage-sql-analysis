@@ -1,0 +1,694 @@
+country,year,facility_type,water_usage_million_litres,electricity_usage_gwh,num_facilities,region
+Argentina,2019,Enterprise/Standard,2772.86,4241.73,48,Latin America
+Argentina,2020,Enterprise/Standard,2814.93,4218.16,48,Latin America
+Argentina,2021,Enterprise/Standard,2650.15,4272.27,48,Latin America
+Argentina,2022,Enterprise/Standard,2624.18,4207.44,48,Latin America
+Argentina,2023,Enterprise/Standard,2634.39,4229.5,48,Latin America
+Argentina,2024,Enterprise/Standard,2600.64,4214.42,48,Latin America
+Argentina,2025,Enterprise/Standard,2487.28,4039.69,48,Latin America
+Australia,2019,Colocation,14075.83,18842.48,39,Asia Pacific
+Australia,2019,Enterprise/Standard,12513.78,29547.13,326,Asia Pacific
+Australia,2019,Hyperscale/AI,31291.93,21237.02,31,Asia Pacific
+Australia,2020,Colocation,14263.13,19217.94,39,Asia Pacific
+Australia,2020,Enterprise/Standard,12830.05,30067.01,326,Asia Pacific
+Australia,2020,Hyperscale/AI,36075.02,24335.37,31,Asia Pacific
+Australia,2021,Colocation,14979.04,20227.64,39,Asia Pacific
+Australia,2021,Enterprise/Standard,12408.37,29734.25,326,Asia Pacific
+Australia,2021,Hyperscale/AI,41172.76,28606.42,31,Asia Pacific
+Australia,2022,Colocation,14211.53,20167.07,39,Asia Pacific
+Australia,2022,Enterprise/Standard,12449.48,29824.16,326,Asia Pacific
+Australia,2022,Hyperscale/AI,50831.04,35478.38,31,Asia Pacific
+Australia,2023,Colocation,14796.67,20738.23,39,Asia Pacific
+Australia,2023,Enterprise/Standard,12447.56,30007.43,326,Asia Pacific
+Australia,2023,Hyperscale/AI,56114.88,39032.99,31,Asia Pacific
+Australia,2024,Colocation,15886.79,21866.08,39,Asia Pacific
+Australia,2024,Enterprise/Standard,12783.25,30458.4,326,Asia Pacific
+Australia,2024,Hyperscale/AI,68366.6,47144.93,31,Asia Pacific
+Australia,2025,Colocation,16340.62,22599.5,39,Asia Pacific
+Australia,2025,Enterprise/Standard,12494.87,30533.91,326,Asia Pacific
+Australia,2025,Hyperscale/AI,85658.83,58150.64,31,Asia Pacific
+Austria,2019,Colocation,136.21,1698.01,4,Europe
+Austria,2019,Enterprise/Standard,4228.78,9387.82,89,Europe
+Austria,2019,Hyperscale/AI,2390.88,1416.61,2,Europe
+Austria,2020,Colocation,130.3,1693.7,4,Europe
+Austria,2020,Enterprise/Standard,4302.57,9485.37,89,Europe
+Austria,2020,Hyperscale/AI,2407.01,1391.5,2,Europe
+Austria,2021,Colocation,119.19,1432.78,4,Europe
+Austria,2021,Enterprise/Standard,4318.64,9533.87,89,Europe
+Austria,2021,Hyperscale/AI,3172.79,1892.73,2,Europe
+Austria,2022,Colocation,136.14,1753.22,4,Europe
+Austria,2022,Enterprise/Standard,4476.35,9794.16,89,Europe
+Austria,2022,Hyperscale/AI,3233.89,1884.02,2,Europe
+Austria,2023,Colocation,155.96,1927.29,4,Europe
+Austria,2023,Enterprise/Standard,4131.71,9539.48,89,Europe
+Austria,2023,Hyperscale/AI,4374.7,2618.64,2,Europe
+Austria,2024,Colocation,137.68,1716.21,4,Europe
+Austria,2024,Enterprise/Standard,4161.74,9575.68,89,Europe
+Austria,2024,Hyperscale/AI,5019.97,3012.96,2,Europe
+Austria,2025,Colocation,141.93,1837.62,4,Europe
+Austria,2025,Enterprise/Standard,4169.01,9650.09,89,Europe
+Austria,2025,Hyperscale/AI,5010.81,3051.37,2,Europe
+Belgium,2019,Colocation,1294.05,1847.83,3,Europe
+Belgium,2019,Enterprise/Standard,3371.41,9052.69,93,Europe
+Belgium,2019,Hyperscale/AI,1885.41,1791.67,3,Europe
+Belgium,2020,Colocation,1697.39,1857.7,3,Europe
+Belgium,2020,Enterprise/Standard,3331.68,9301.21,93,Europe
+Belgium,2020,Hyperscale/AI,2208.55,1828.88,3,Europe
+Belgium,2021,Colocation,1871.18,2188.42,3,Europe
+Belgium,2021,Enterprise/Standard,3351.85,9180.96,93,Europe
+Belgium,2021,Hyperscale/AI,2469.0,2017.63,3,Europe
+Belgium,2022,Colocation,2046.53,2377.07,3,Europe
+Belgium,2022,Enterprise/Standard,3477.22,9439.62,93,Europe
+Belgium,2022,Hyperscale/AI,3914.35,3046.05,3,Europe
+Belgium,2023,Colocation,2239.17,2538.72,3,Europe
+Belgium,2023,Enterprise/Standard,3210.59,9194.08,93,Europe
+Belgium,2023,Hyperscale/AI,4056.95,3647.49,3,Europe
+Belgium,2024,Colocation,1684.23,2577.56,3,Europe
+Belgium,2024,Enterprise/Standard,3209.41,9032.87,93,Europe
+Belgium,2024,Hyperscale/AI,4310.92,3806.47,3,Europe
+Belgium,2025,Colocation,2362.93,2808.01,3,Europe
+Belgium,2025,Enterprise/Standard,3138.31,9380.45,93,Europe
+Belgium,2025,Hyperscale/AI,5028.98,4287.69,3,Europe
+Brazil,2019,Colocation,7022.81,11553.18,26,Latin America
+Brazil,2019,Enterprise/Standard,11539.91,24444.23,262,Latin America
+Brazil,2019,Hyperscale/AI,12745.3,7851.12,10,Latin America
+Brazil,2020,Colocation,7568.13,12139.67,26,Latin America
+Brazil,2020,Enterprise/Standard,11838.75,24616.89,262,Latin America
+Brazil,2020,Hyperscale/AI,13591.92,8668.45,10,Latin America
+Brazil,2021,Colocation,7710.98,12727.02,26,Latin America
+Brazil,2021,Enterprise/Standard,11677.08,24683.15,262,Latin America
+Brazil,2021,Hyperscale/AI,17324.01,11210.74,10,Latin America
+Brazil,2022,Colocation,8258.3,13114.87,26,Latin America
+Brazil,2022,Enterprise/Standard,11559.73,24669.28,262,Latin America
+Brazil,2022,Hyperscale/AI,19022.46,12025.07,10,Latin America
+Brazil,2023,Colocation,8211.94,13533.06,26,Latin America
+Brazil,2023,Enterprise/Standard,11686.67,24954.17,262,Latin America
+Brazil,2023,Hyperscale/AI,21727.36,14304.72,10,Latin America
+Brazil,2024,Colocation,8793.92,14555.24,26,Latin America
+Brazil,2024,Enterprise/Standard,11651.29,24948.48,262,Latin America
+Brazil,2024,Hyperscale/AI,28783.49,17849.5,10,Latin America
+Brazil,2025,Colocation,9299.31,15231.76,26,Latin America
+Brazil,2025,Enterprise/Standard,11383.52,25142.99,262,Latin America
+Brazil,2025,Hyperscale/AI,32848.08,21450.94,10,Latin America
+Canada,2019,Colocation,16520.18,16851.4,37,North America
+Canada,2019,Enterprise/Standard,16365.95,34609.45,371,North America
+Canada,2019,Hyperscale/AI,7595.23,5586.88,7,North America
+Canada,2020,Colocation,17693.95,18094.35,37,North America
+Canada,2020,Enterprise/Standard,15844.18,34219.75,371,North America
+Canada,2020,Hyperscale/AI,8664.29,6349.31,7,North America
+Canada,2021,Colocation,18804.67,19281.28,37,North America
+Canada,2021,Enterprise/Standard,15814.63,34452.9,371,North America
+Canada,2021,Hyperscale/AI,9997.41,7411.24,7,North America
+Canada,2022,Colocation,17692.44,18582.31,37,North America
+Canada,2022,Enterprise/Standard,15709.72,34623.18,371,North America
+Canada,2022,Hyperscale/AI,11772.35,8872.2,7,North America
+Canada,2023,Colocation,19642.39,20458.41,37,North America
+Canada,2023,Enterprise/Standard,15596.31,35024.52,371,North America
+Canada,2023,Hyperscale/AI,11882.47,9503.29,7,North America
+Canada,2024,Colocation,19734.34,21141.14,37,North America
+Canada,2024,Enterprise/Standard,15581.04,34835.74,371,North America
+Canada,2024,Hyperscale/AI,14285.26,11153.1,7,North America
+Canada,2025,Colocation,20568.25,21885.75,37,North America
+Canada,2025,Enterprise/Standard,15766.15,35649.46,371,North America
+Canada,2025,Hyperscale/AI,16413.96,13251.47,7,North America
+Chile,2019,Colocation,1734.01,3111.64,7,Latin America
+Chile,2019,Enterprise/Standard,2091.02,5180.32,52,Latin America
+Chile,2019,Hyperscale/AI,4226.23,2131.63,3,Latin America
+Chile,2020,Colocation,1807.08,3359.11,7,Latin America
+Chile,2020,Enterprise/Standard,2157.95,5439.67,52,Latin America
+Chile,2020,Hyperscale/AI,4902.48,2479.14,3,Latin America
+Chile,2021,Colocation,1939.53,3763.33,7,Latin America
+Chile,2021,Enterprise/Standard,2017.66,5155.65,52,Latin America
+Chile,2021,Hyperscale/AI,4767.25,2431.66,3,Latin America
+Chile,2022,Colocation,1910.38,3789.81,7,Latin America
+Chile,2022,Enterprise/Standard,2159.06,5290.95,52,Latin America
+Chile,2022,Hyperscale/AI,6085.37,3095.94,3,Latin America
+Chile,2023,Colocation,1988.19,4020.67,7,Latin America
+Chile,2023,Enterprise/Standard,1974.92,5194.04,52,Latin America
+Chile,2023,Hyperscale/AI,7072.17,3598.05,3,Latin America
+Chile,2024,Colocation,1852.16,4026.37,7,Latin America
+Chile,2024,Enterprise/Standard,1950.34,5227.67,52,Latin America
+Chile,2024,Hyperscale/AI,8016.43,4110.05,3,Latin America
+Chile,2025,Colocation,1936.86,4249.32,7,Latin America
+Chile,2025,Enterprise/Standard,2215.73,5471.67,52,Latin America
+Chile,2025,Hyperscale/AI,8619.53,4479.4,3,Latin America
+China,2019,Colocation,3307.68,4383.18,9,Asia Pacific
+China,2019,Enterprise/Standard,22217.65,50078.83,518,Asia Pacific
+China,2019,Hyperscale/AI,25702.71,18098.3,21,Asia Pacific
+China,2020,Colocation,3461.85,4596.16,9,Asia Pacific
+China,2020,Enterprise/Standard,21732.44,50331.2,518,Asia Pacific
+China,2020,Hyperscale/AI,30026.89,20824.05,21,Asia Pacific
+China,2021,Colocation,3631.48,4778.07,9,Asia Pacific
+China,2021,Enterprise/Standard,21935.4,50697.61,518,Asia Pacific
+China,2021,Hyperscale/AI,33694.07,23935.63,21,Asia Pacific
+China,2022,Colocation,3653.98,4708.63,9,Asia Pacific
+China,2022,Enterprise/Standard,22080.86,51071.78,518,Asia Pacific
+China,2022,Hyperscale/AI,40352.07,28204.67,21,Asia Pacific
+China,2023,Colocation,3458.37,4615.4,9,Asia Pacific
+China,2023,Enterprise/Standard,22142.32,51580.95,518,Asia Pacific
+China,2023,Hyperscale/AI,46805.79,32751.12,21,Asia Pacific
+China,2024,Colocation,3265.04,4423.34,9,Asia Pacific
+China,2024,Enterprise/Standard,21444.3,50851.31,518,Asia Pacific
+China,2024,Hyperscale/AI,48040.44,34043.41,21,Asia Pacific
+China,2025,Colocation,3597.21,4918.77,9,Asia Pacific
+China,2025,Enterprise/Standard,21707.22,51633.51,518,Asia Pacific
+China,2025,Hyperscale/AI,57017.71,40913.45,21,Asia Pacific
+Denmark,2019,Colocation,1637.65,2133.18,4,Europe
+Denmark,2019,Enterprise/Standard,2758.02,7372.76,68,Europe
+Denmark,2019,Hyperscale/AI,11066.4,6512.32,9,Europe
+Denmark,2020,Colocation,1748.07,2191.57,4,Europe
+Denmark,2020,Enterprise/Standard,2685.55,7228.4,68,Europe
+Denmark,2020,Hyperscale/AI,12829.8,7513.71,9,Europe
+Denmark,2021,Colocation,1660.6,2064.55,4,Europe
+Denmark,2021,Enterprise/Standard,2664.47,7135.43,68,Europe
+Denmark,2021,Hyperscale/AI,15001.1,8992.35,9,Europe
+Denmark,2022,Colocation,1801.52,2266.62,4,Europe
+Denmark,2022,Enterprise/Standard,2725.62,7433.37,68,Europe
+Denmark,2022,Hyperscale/AI,17303.36,10514.96,9,Europe
+Denmark,2023,Colocation,1803.3,2304.82,4,Europe
+Denmark,2023,Enterprise/Standard,2785.32,7437.71,68,Europe
+Denmark,2023,Hyperscale/AI,18802.45,11134.69,9,Europe
+Denmark,2024,Colocation,1988.0,2481.69,4,Europe
+Denmark,2024,Enterprise/Standard,2729.73,7502.08,68,Europe
+Denmark,2024,Hyperscale/AI,23828.13,14028.8,9,Europe
+Denmark,2025,Colocation,2331.51,2838.03,4,Europe
+Denmark,2025,Enterprise/Standard,2681.81,7355.99,68,Europe
+Denmark,2025,Hyperscale/AI,23224.13,14788.26,9,Europe
+Finland,2019,Colocation,6368.19,5307.27,14,Europe
+Finland,2019,Enterprise/Standard,1766.96,4444.33,53,Europe
+Finland,2019,Hyperscale/AI,2784.79,2299.15,4,Europe
+Finland,2020,Colocation,6762.22,5593.4,14,Europe
+Finland,2020,Enterprise/Standard,1801.81,4463.78,53,Europe
+Finland,2020,Hyperscale/AI,3171.08,2824.02,4,Europe
+Finland,2021,Colocation,6601.17,5623.04,14,Europe
+Finland,2021,Enterprise/Standard,1797.66,4485.84,53,Europe
+Finland,2021,Hyperscale/AI,3172.28,2808.23,4,Europe
+Finland,2022,Colocation,7689.22,6290.53,14,Europe
+Finland,2022,Enterprise/Standard,1669.07,4281.73,53,Europe
+Finland,2022,Hyperscale/AI,3740.53,3166.38,4,Europe
+Finland,2023,Colocation,6619.17,5838.11,14,Europe
+Finland,2023,Enterprise/Standard,1669.44,4330.47,53,Europe
+Finland,2023,Hyperscale/AI,4151.15,3620.74,4,Europe
+Finland,2024,Colocation,7071.02,6211.92,14,Europe
+Finland,2024,Enterprise/Standard,1745.85,4468.53,53,Europe
+Finland,2024,Hyperscale/AI,4464.77,3879.57,4,Europe
+Finland,2025,Colocation,7480.37,6441.33,14,Europe
+Finland,2025,Enterprise/Standard,1693.19,4568.75,53,Europe
+Finland,2025,Hyperscale/AI,5164.16,4959.59,4,Europe
+France,2019,Colocation,14722.46,20437.93,43,Europe
+France,2019,Enterprise/Standard,21207.67,47340.94,512,Europe
+France,2019,Hyperscale/AI,866.65,1714.91,3,Europe
+France,2020,Colocation,14093.28,19868.86,43,Europe
+France,2020,Enterprise/Standard,20862.67,47276.4,512,Europe
+France,2020,Hyperscale/AI,969.83,2329.97,3,Europe
+France,2021,Colocation,15219.33,21282.89,43,Europe
+France,2021,Enterprise/Standard,21293.32,47668.59,512,Europe
+France,2021,Hyperscale/AI,930.83,2313.71,3,Europe
+France,2022,Colocation,14714.56,21526.94,43,Europe
+France,2022,Enterprise/Standard,20967.57,47953.85,512,Europe
+France,2022,Hyperscale/AI,1087.07,2978.32,3,Europe
+France,2023,Colocation,15851.65,23047.56,43,Europe
+France,2023,Enterprise/Standard,20419.15,47569.99,512,Europe
+France,2023,Hyperscale/AI,1395.23,3213.71,3,Europe
+France,2024,Colocation,16263.28,23959.45,43,Europe
+France,2024,Enterprise/Standard,20766.32,48180.34,512,Europe
+France,2024,Hyperscale/AI,1466.22,3706.6,3,Europe
+France,2025,Colocation,17144.84,25465.75,43,Europe
+France,2025,Enterprise/Standard,20773.18,48335.54,512,Europe
+France,2025,Hyperscale/AI,1600.26,4328.3,3,Europe
+Germany,2019,Colocation,19448.59,31006.87,71,Europe
+Germany,2019,Enterprise/Standard,23247.27,46919.41,505,Europe
+Germany,2019,Hyperscale/AI,7285.29,6761.63,8,Europe
+Germany,2020,Colocation,19533.96,32894.5,71,Europe
+Germany,2020,Enterprise/Standard,23200.56,47390.6,505,Europe
+Germany,2020,Hyperscale/AI,7383.73,7200.41,8,Europe
+Germany,2021,Colocation,20526.34,34437.55,71,Europe
+Germany,2021,Enterprise/Standard,23046.16,47838.81,505,Europe
+Germany,2021,Hyperscale/AI,10015.86,9622.61,8,Europe
+Germany,2022,Colocation,22198.89,36178.61,71,Europe
+Germany,2022,Enterprise/Standard,23105.4,47561.02,505,Europe
+Germany,2022,Hyperscale/AI,12116.26,11110.87,8,Europe
+Germany,2023,Colocation,20804.79,36518.85,71,Europe
+Germany,2023,Enterprise/Standard,22934.48,47935.38,505,Europe
+Germany,2023,Hyperscale/AI,13658.02,13270.3,8,Europe
+Germany,2024,Colocation,22466.68,37456.07,71,Europe
+Germany,2024,Enterprise/Standard,23272.65,47805.43,505,Europe
+Germany,2024,Hyperscale/AI,14784.21,14079.44,8,Europe
+Germany,2025,Colocation,23282.31,39844.29,71,Europe
+Germany,2025,Enterprise/Standard,22940.67,48619.8,505,Europe
+Germany,2025,Hyperscale/AI,18337.06,17337.15,8,Europe
+Hong Kong,2019,Colocation,8361.07,12526.02,28,Asia Pacific
+Hong Kong,2019,Enterprise/Standard,3967.18,9369.87,96,Asia Pacific
+Hong Kong,2019,Hyperscale/AI,929.81,1461.33,2,Asia Pacific
+Hong Kong,2020,Colocation,9080.54,13618.47,28,Asia Pacific
+Hong Kong,2020,Enterprise/Standard,3982.45,9590.4,96,Asia Pacific
+Hong Kong,2020,Hyperscale/AI,1366.2,1952.72,2,Asia Pacific
+Hong Kong,2021,Colocation,9207.72,13718.92,28,Asia Pacific
+Hong Kong,2021,Enterprise/Standard,3757.05,9221.62,96,Asia Pacific
+Hong Kong,2021,Hyperscale/AI,1162.85,1864.91,2,Asia Pacific
+Hong Kong,2022,Colocation,9563.07,13502.56,28,Asia Pacific
+Hong Kong,2022,Enterprise/Standard,3803.23,9253.3,96,Asia Pacific
+Hong Kong,2022,Hyperscale/AI,1360.46,2244.67,2,Asia Pacific
+Hong Kong,2023,Colocation,10113.52,14982.53,28,Asia Pacific
+Hong Kong,2023,Enterprise/Standard,3811.86,9260.9,96,Asia Pacific
+Hong Kong,2023,Hyperscale/AI,1943.53,3221.23,2,Asia Pacific
+Hong Kong,2024,Colocation,10647.55,15765.71,28,Asia Pacific
+Hong Kong,2024,Enterprise/Standard,3804.38,9426.81,96,Asia Pacific
+Hong Kong,2024,Hyperscale/AI,1872.95,3239.98,2,Asia Pacific
+Hong Kong,2025,Colocation,10053.5,16000.48,28,Asia Pacific
+Hong Kong,2025,Enterprise/Standard,3740.19,9555.07,96,Asia Pacific
+Hong Kong,2025,Hyperscale/AI,1876.47,3386.94,2,Asia Pacific
+India,2019,Colocation,10203.82,12168.48,28,Asia Pacific
+India,2019,Enterprise/Standard,12382.49,28871.22,294,Asia Pacific
+India,2019,Hyperscale/AI,15447.23,15716.31,20,Asia Pacific
+India,2020,Colocation,12099.21,13322.09,28,Asia Pacific
+India,2020,Enterprise/Standard,12513.95,29215.25,294,Asia Pacific
+India,2020,Hyperscale/AI,16700.41,17293.69,20,Asia Pacific
+India,2021,Colocation,12164.16,13620.98,28,Asia Pacific
+India,2021,Enterprise/Standard,11993.58,28499.03,294,Asia Pacific
+India,2021,Hyperscale/AI,19498.28,20112.72,20,Asia Pacific
+India,2022,Colocation,12352.86,13895.3,28,Asia Pacific
+India,2022,Enterprise/Standard,12086.37,28956.42,294,Asia Pacific
+India,2022,Hyperscale/AI,22389.93,23233.39,20,Asia Pacific
+India,2023,Colocation,11979.41,13831.28,28,Asia Pacific
+India,2023,Enterprise/Standard,12160.06,29086.61,294,Asia Pacific
+India,2023,Hyperscale/AI,27892.45,27706.14,20,Asia Pacific
+India,2024,Colocation,12344.83,14688.02,28,Asia Pacific
+India,2024,Enterprise/Standard,12435.15,29444.16,294,Asia Pacific
+India,2024,Hyperscale/AI,30481.25,31568.9,20,Asia Pacific
+India,2025,Colocation,13011.68,15688.17,28,Asia Pacific
+India,2025,Enterprise/Standard,12129.16,29049.9,294,Asia Pacific
+India,2025,Hyperscale/AI,34798.87,35414.08,20,Asia Pacific
+Indonesia,2019,Colocation,4803.95,3244.2,6,Asia Pacific
+Indonesia,2019,Enterprise/Standard,7358.81,17402.13,182,Asia Pacific
+Indonesia,2019,Hyperscale/AI,8636.62,4923.21,5,Asia Pacific
+Indonesia,2020,Colocation,5219.43,3610.87,6,Asia Pacific
+Indonesia,2020,Enterprise/Standard,7317.46,17299.9,182,Asia Pacific
+Indonesia,2020,Hyperscale/AI,9409.17,5291.95,5,Asia Pacific
+Indonesia,2021,Colocation,5221.61,3431.11,6,Asia Pacific
+Indonesia,2021,Enterprise/Standard,7204.68,17506.98,182,Asia Pacific
+Indonesia,2021,Hyperscale/AI,9907.26,5666.27,5,Asia Pacific
+Indonesia,2022,Colocation,5385.68,3611.31,6,Asia Pacific
+Indonesia,2022,Enterprise/Standard,7320.52,17704.95,182,Asia Pacific
+Indonesia,2022,Hyperscale/AI,13627.86,7732.2,5,Asia Pacific
+Indonesia,2023,Colocation,5410.68,3750.91,6,Asia Pacific
+Indonesia,2023,Enterprise/Standard,7139.57,17372.86,182,Asia Pacific
+Indonesia,2023,Hyperscale/AI,15406.99,9072.31,5,Asia Pacific
+Indonesia,2024,Colocation,5867.18,4037.51,6,Asia Pacific
+Indonesia,2024,Enterprise/Standard,7463.66,18041.74,182,Asia Pacific
+Indonesia,2024,Hyperscale/AI,18668.68,11006.87,5,Asia Pacific
+Indonesia,2025,Colocation,5684.01,4006.37,6,Asia Pacific
+Indonesia,2025,Enterprise/Standard,7154.49,17980.67,182,Asia Pacific
+Indonesia,2025,Hyperscale/AI,23220.96,13884.24,5,Asia Pacific
+Ireland,2019,Colocation,8086.92,10498.34,22,Europe
+Ireland,2019,Enterprise/Standard,2745.59,6419.76,70,Europe
+Ireland,2019,Hyperscale/AI,29427.61,22258.82,31,Europe
+Ireland,2020,Colocation,8146.4,11065.57,22,Europe
+Ireland,2020,Enterprise/Standard,2903.34,6585.66,70,Europe
+Ireland,2020,Hyperscale/AI,36111.27,26595.46,31,Europe
+Ireland,2021,Colocation,9226.36,11571.35,22,Europe
+Ireland,2021,Enterprise/Standard,2968.78,6771.21,70,Europe
+Ireland,2021,Hyperscale/AI,42247.52,30881.15,31,Europe
+Ireland,2022,Colocation,9514.57,12093.13,22,Europe
+Ireland,2022,Enterprise/Standard,2958.55,6938.72,70,Europe
+Ireland,2022,Hyperscale/AI,49356.67,35675.2,31,Europe
+Ireland,2023,Colocation,9817.55,12438.18,22,Europe
+Ireland,2023,Enterprise/Standard,2874.63,6781.84,70,Europe
+Ireland,2023,Hyperscale/AI,56524.12,41527.95,31,Europe
+Ireland,2024,Colocation,10559.39,13418.61,22,Europe
+Ireland,2024,Enterprise/Standard,2828.02,6604.76,70,Europe
+Ireland,2024,Hyperscale/AI,65447.83,48291.79,31,Europe
+Ireland,2025,Colocation,11572.67,14734.93,22,Europe
+Ireland,2025,Enterprise/Standard,2979.96,6981.36,70,Europe
+Ireland,2025,Hyperscale/AI,75406.81,55675.33,31,Europe
+Israel,2019,Enterprise/Standard,2330.45,4758.12,50,Middle East & Africa
+Israel,2020,Enterprise/Standard,2459.29,4944.46,50,Middle East & Africa
+Israel,2021,Enterprise/Standard,2387.48,4814.19,50,Middle East & Africa
+Israel,2022,Enterprise/Standard,2329.5,4815.96,50,Middle East & Africa
+Israel,2023,Enterprise/Standard,2425.16,4943.65,50,Middle East & Africa
+Israel,2024,Enterprise/Standard,2406.02,4991.36,50,Middle East & Africa
+Israel,2025,Enterprise/Standard,2401.28,4930.79,50,Middle East & Africa
+Italy,2019,Colocation,4922.86,6460.72,14,Europe
+Italy,2019,Enterprise/Standard,10667.64,22116.36,233,Europe
+Italy,2019,Hyperscale/AI,2762.86,2595.6,3,Europe
+Italy,2020,Colocation,5821.95,7578.22,14,Europe
+Italy,2020,Enterprise/Standard,10506.87,22072.23,233,Europe
+Italy,2020,Hyperscale/AI,3461.88,2889.82,3,Europe
+Italy,2021,Colocation,6143.06,7860.36,14,Europe
+Italy,2021,Enterprise/Standard,10623.95,22438.2,233,Europe
+Italy,2021,Hyperscale/AI,4146.45,3778.53,3,Europe
+Italy,2022,Colocation,6035.29,7704.38,14,Europe
+Italy,2022,Enterprise/Standard,10660.85,22496.81,233,Europe
+Italy,2022,Hyperscale/AI,5137.33,4736.85,3,Europe
+Italy,2023,Colocation,5708.04,7619.87,14,Europe
+Italy,2023,Enterprise/Standard,10610.32,22435.71,233,Europe
+Italy,2023,Hyperscale/AI,5429.49,5573.03,3,Europe
+Italy,2024,Colocation,6203.32,8542.26,14,Europe
+Italy,2024,Enterprise/Standard,10393.58,22435.34,233,Europe
+Italy,2024,Hyperscale/AI,6131.36,6581.41,3,Europe
+Italy,2025,Colocation,6769.82,8692.61,14,Europe
+Italy,2025,Enterprise/Standard,10399.02,23024.81,233,Europe
+Italy,2025,Hyperscale/AI,9345.44,8725.55,3,Europe
+Japan,2019,Colocation,25149.95,30557.53,58,Asia Pacific
+Japan,2019,Enterprise/Standard,6417.91,16000.03,167,Asia Pacific
+Japan,2019,Hyperscale/AI,12357.87,8792.01,11,Asia Pacific
+Japan,2020,Colocation,26620.16,32411.91,58,Asia Pacific
+Japan,2020,Enterprise/Standard,6366.2,16292.34,167,Asia Pacific
+Japan,2020,Hyperscale/AI,13060.57,9387.19,11,Asia Pacific
+Japan,2021,Colocation,27356.03,32719.16,58,Asia Pacific
+Japan,2021,Enterprise/Standard,6449.55,16084.3,167,Asia Pacific
+Japan,2021,Hyperscale/AI,16268.11,11652.43,11,Asia Pacific
+Japan,2022,Colocation,27862.35,34152.62,58,Asia Pacific
+Japan,2022,Enterprise/Standard,6376.12,16270.63,167,Asia Pacific
+Japan,2022,Hyperscale/AI,18735.03,13786.49,11,Asia Pacific
+Japan,2023,Colocation,28726.4,34689.9,58,Asia Pacific
+Japan,2023,Enterprise/Standard,6516.87,16400.53,167,Asia Pacific
+Japan,2023,Hyperscale/AI,19505.68,15189.7,11,Asia Pacific
+Japan,2024,Colocation,29069.71,36186.03,58,Asia Pacific
+Japan,2024,Enterprise/Standard,6672.24,16619.36,167,Asia Pacific
+Japan,2024,Hyperscale/AI,24671.76,18761.49,11,Asia Pacific
+Japan,2025,Colocation,31417.63,39576.97,58,Asia Pacific
+Japan,2025,Enterprise/Standard,6196.63,16200.52,167,Asia Pacific
+Japan,2025,Hyperscale/AI,27181.51,21472.84,11,Asia Pacific
+Malaysia,2019,Colocation,8632.91,10316.45,23,Asia Pacific
+Malaysia,2019,Enterprise/Standard,3945.64,10399.01,104,Asia Pacific
+Malaysia,2019,Hyperscale/AI,2196.98,1764.77,2,Asia Pacific
+Malaysia,2020,Colocation,9020.33,10743.58,23,Asia Pacific
+Malaysia,2020,Enterprise/Standard,3914.57,10434.34,104,Asia Pacific
+Malaysia,2020,Hyperscale/AI,2290.43,1852.79,2,Asia Pacific
+Malaysia,2021,Colocation,9975.22,11312.61,23,Asia Pacific
+Malaysia,2021,Enterprise/Standard,3960.74,10440.38,104,Asia Pacific
+Malaysia,2021,Hyperscale/AI,3284.53,2661.44,2,Asia Pacific
+Malaysia,2022,Colocation,9904.63,11269.62,23,Asia Pacific
+Malaysia,2022,Enterprise/Standard,3881.78,10654.96,104,Asia Pacific
+Malaysia,2022,Hyperscale/AI,3944.56,3247.5,2,Asia Pacific
+Malaysia,2023,Colocation,10518.94,12487.61,23,Asia Pacific
+Malaysia,2023,Enterprise/Standard,3960.15,10632.79,104,Asia Pacific
+Malaysia,2023,Hyperscale/AI,4543.36,3724.21,2,Asia Pacific
+Malaysia,2024,Colocation,10960.06,12972.05,23,Asia Pacific
+Malaysia,2024,Enterprise/Standard,3704.25,10502.64,104,Asia Pacific
+Malaysia,2024,Hyperscale/AI,5232.28,4290.79,2,Asia Pacific
+Malaysia,2025,Colocation,12023.14,14077.63,23,Asia Pacific
+Malaysia,2025,Enterprise/Standard,3861.95,10832.21,104,Asia Pacific
+Malaysia,2025,Hyperscale/AI,6346.26,5197.06,2,Asia Pacific
+Mexico,2019,Colocation,1158.12,3329.98,5,North America
+Mexico,2019,Enterprise/Standard,1694.45,5576.88,61,North America
+Mexico,2020,Colocation,1261.33,3719.01,5,North America
+Mexico,2020,Enterprise/Standard,1724.81,5585.2,61,North America
+Mexico,2021,Colocation,1250.86,3691.58,5,North America
+Mexico,2021,Enterprise/Standard,1707.22,5522.7,61,North America
+Mexico,2022,Colocation,1402.27,3781.86,5,North America
+Mexico,2022,Enterprise/Standard,1599.59,5598.67,61,North America
+Mexico,2023,Colocation,1210.68,3582.0,5,North America
+Mexico,2023,Enterprise/Standard,1737.17,5795.85,61,North America
+Mexico,2024,Colocation,1307.39,3699.89,5,North America
+Mexico,2024,Enterprise/Standard,1744.41,5644.51,61,North America
+Mexico,2025,Colocation,1657.68,4476.32,5,North America
+Mexico,2025,Enterprise/Standard,1611.75,5508.61,61,North America
+Netherlands,2019,Colocation,18569.55,19603.7,46,Europe
+Netherlands,2019,Enterprise/Standard,15381.45,36886.09,386,Europe
+Netherlands,2019,Hyperscale/AI,10723.66,10027.73,12,Europe
+Netherlands,2020,Colocation,19057.87,20591.38,46,Europe
+Netherlands,2020,Enterprise/Standard,14950.53,36408.7,386,Europe
+Netherlands,2020,Hyperscale/AI,12244.65,11502.03,12,Europe
+Netherlands,2021,Colocation,20484.16,21497.07,46,Europe
+Netherlands,2021,Enterprise/Standard,15749.23,37801.95,386,Europe
+Netherlands,2021,Hyperscale/AI,13771.28,14247.79,12,Europe
+Netherlands,2022,Colocation,20249.46,21864.89,46,Europe
+Netherlands,2022,Enterprise/Standard,15350.47,37588.35,386,Europe
+Netherlands,2022,Hyperscale/AI,17432.4,16218.42,12,Europe
+Netherlands,2023,Colocation,21757.16,24004.83,46,Europe
+Netherlands,2023,Enterprise/Standard,15005.49,37549.52,386,Europe
+Netherlands,2023,Hyperscale/AI,17876.61,18354.24,12,Europe
+Netherlands,2024,Colocation,21644.14,24188.07,46,Europe
+Netherlands,2024,Enterprise/Standard,15075.06,37786.98,386,Europe
+Netherlands,2024,Hyperscale/AI,25843.96,23929.73,12,Europe
+Netherlands,2025,Colocation,24067.2,25708.81,46,Europe
+Netherlands,2025,Enterprise/Standard,14884.34,37387.59,386,Europe
+Netherlands,2025,Hyperscale/AI,24868.04,25420.06,12,Europe
+New Zealand,2019,Enterprise/Standard,3807.59,10450.16,107,Asia Pacific
+New Zealand,2019,Hyperscale/AI,4705.78,2038.75,2,Asia Pacific
+New Zealand,2020,Enterprise/Standard,3638.26,10451.6,107,Asia Pacific
+New Zealand,2020,Hyperscale/AI,6370.02,2767.43,2,Asia Pacific
+New Zealand,2021,Enterprise/Standard,3595.31,10314.79,107,Asia Pacific
+New Zealand,2021,Hyperscale/AI,7579.88,3277.95,2,Asia Pacific
+New Zealand,2022,Enterprise/Standard,3735.89,10612.83,107,Asia Pacific
+New Zealand,2022,Hyperscale/AI,6238.34,2703.95,2,Asia Pacific
+New Zealand,2023,Enterprise/Standard,3739.87,10773.39,107,Asia Pacific
+New Zealand,2023,Hyperscale/AI,8589.35,3745.86,2,Asia Pacific
+New Zealand,2024,Enterprise/Standard,3784.8,10902.93,107,Asia Pacific
+New Zealand,2024,Hyperscale/AI,8130.87,3598.56,2,Asia Pacific
+New Zealand,2025,Enterprise/Standard,3805.24,10886.44,107,Asia Pacific
+New Zealand,2025,Hyperscale/AI,11337.52,5086.73,2,Asia Pacific
+Norway,2019,Enterprise/Standard,3609.23,7031.42,71,Europe
+Norway,2019,Hyperscale/AI,442.54,258.54,1,Europe
+Norway,2020,Enterprise/Standard,3723.49,7142.94,71,Europe
+Norway,2020,Hyperscale/AI,635.4,372.44,1,Europe
+Norway,2021,Enterprise/Standard,3629.67,6976.61,71,Europe
+Norway,2021,Hyperscale/AI,809.17,486.22,1,Europe
+Norway,2022,Enterprise/Standard,3614.88,7223.33,71,Europe
+Norway,2022,Hyperscale/AI,812.03,491.18,1,Europe
+Norway,2023,Enterprise/Standard,3569.03,6928.09,71,Europe
+Norway,2023,Hyperscale/AI,921.06,558.88,1,Europe
+Norway,2024,Enterprise/Standard,3709.24,7196.03,71,Europe
+Norway,2024,Hyperscale/AI,839.01,516.61,1,Europe
+Norway,2025,Enterprise/Standard,3862.4,7331.52,71,Europe
+Norway,2025,Hyperscale/AI,1105.26,685.31,1,Europe
+Poland,2019,Colocation,1803.46,4501.41,8,Europe
+Poland,2019,Enterprise/Standard,4711.8,11570.14,116,Europe
+Poland,2019,Hyperscale/AI,35.05,319.39,1,Europe
+Poland,2020,Colocation,1491.63,4146.16,8,Europe
+Poland,2020,Enterprise/Standard,4579.08,11567.02,116,Europe
+Poland,2020,Hyperscale/AI,48.48,439.51,1,Europe
+Poland,2021,Colocation,1835.42,4591.92,8,Europe
+Poland,2021,Enterprise/Standard,4519.62,11747.12,116,Europe
+Poland,2021,Hyperscale/AI,51.1,471.94,1,Europe
+Poland,2022,Colocation,1778.28,4491.39,8,Europe
+Poland,2022,Enterprise/Standard,4545.5,11634.39,116,Europe
+Poland,2022,Hyperscale/AI,60.95,575.89,1,Europe
+Poland,2023,Colocation,2320.33,5645.43,8,Europe
+Poland,2023,Enterprise/Standard,4611.52,12035.55,116,Europe
+Poland,2023,Hyperscale/AI,53.09,513.64,1,Europe
+Poland,2024,Colocation,2053.27,5413.58,8,Europe
+Poland,2024,Enterprise/Standard,4374.24,11657.41,116,Europe
+Poland,2024,Hyperscale/AI,97.73,956.22,1,Europe
+Poland,2025,Colocation,1877.79,4950.13,8,Europe
+Poland,2025,Enterprise/Standard,4574.92,12181.69,116,Europe
+Poland,2025,Hyperscale/AI,78.6,774.52,1,Europe
+Portugal,2019,Colocation,758.98,632.63,2,Europe
+Portugal,2019,Enterprise/Standard,3229.53,5919.98,62,Europe
+Portugal,2019,Hyperscale/AI,882.72,762.36,1,Europe
+Portugal,2020,Colocation,798.14,691.98,2,Europe
+Portugal,2020,Enterprise/Standard,3047.29,5788.22,62,Europe
+Portugal,2020,Hyperscale/AI,854.34,757.32,1,Europe
+Portugal,2021,Colocation,946.47,788.31,2,Europe
+Portugal,2021,Enterprise/Standard,3251.77,5916.04,62,Europe
+Portugal,2021,Hyperscale/AI,968.38,874.86,1,Europe
+Portugal,2022,Colocation,1045.89,905.62,2,Europe
+Portugal,2022,Enterprise/Standard,3223.68,5926.24,62,Europe
+Portugal,2022,Hyperscale/AI,1235.24,1125.21,1,Europe
+Portugal,2023,Colocation,1014.4,879.25,2,Europe
+Portugal,2023,Enterprise/Standard,3204.25,5900.13,62,Europe
+Portugal,2023,Hyperscale/AI,1094.25,1014.33,1,Europe
+Portugal,2024,Colocation,1060.53,929.13,2,Europe
+Portugal,2024,Enterprise/Standard,2989.1,5715.63,62,Europe
+Portugal,2024,Hyperscale/AI,1338.95,1245.58,1,Europe
+Portugal,2025,Colocation,1106.12,995.36,2,Europe
+Portugal,2025,Enterprise/Standard,3147.4,5865.96,62,Europe
+Portugal,2025,Hyperscale/AI,1671.06,1547.59,1,Europe
+Russia,2019,Enterprise/Standard,6686.37,12812.8,135,Europe
+Russia,2020,Enterprise/Standard,6794.61,13014.15,135,Europe
+Russia,2021,Enterprise/Standard,6445.0,13016.09,135,Europe
+Russia,2022,Enterprise/Standard,6605.7,13052.63,135,Europe
+Russia,2023,Enterprise/Standard,6634.45,13300.06,135,Europe
+Russia,2024,Enterprise/Standard,6574.84,13148.05,135,Europe
+Russia,2025,Enterprise/Standard,6538.77,13169.54,135,Europe
+Saudi Arabia,2019,Enterprise/Standard,2539.83,5105.92,50,Middle East & Africa
+Saudi Arabia,2020,Enterprise/Standard,2614.43,5258.99,50,Middle East & Africa
+Saudi Arabia,2021,Enterprise/Standard,2508.2,5235.88,50,Middle East & Africa
+Saudi Arabia,2022,Enterprise/Standard,2625.87,5247.2,50,Middle East & Africa
+Saudi Arabia,2023,Enterprise/Standard,2761.35,5412.53,50,Middle East & Africa
+Saudi Arabia,2024,Enterprise/Standard,2628.68,5427.64,50,Middle East & Africa
+Saudi Arabia,2025,Enterprise/Standard,2658.76,5428.36,50,Middle East & Africa
+Singapore,2019,Colocation,6306.94,8590.39,21,Asia Pacific
+Singapore,2019,Enterprise/Standard,4380.29,8875.91,98,Asia Pacific
+Singapore,2019,Hyperscale/AI,11513.88,10083.81,13,Asia Pacific
+Singapore,2020,Colocation,6103.41,8323.15,21,Asia Pacific
+Singapore,2020,Enterprise/Standard,4310.42,8641.45,98,Asia Pacific
+Singapore,2020,Hyperscale/AI,14580.04,12574.48,13,Asia Pacific
+Singapore,2021,Colocation,6998.94,9333.8,21,Asia Pacific
+Singapore,2021,Enterprise/Standard,4343.28,8638.7,98,Asia Pacific
+Singapore,2021,Hyperscale/AI,18529.23,15642.27,13,Asia Pacific
+Singapore,2022,Colocation,6919.76,9380.38,21,Asia Pacific
+Singapore,2022,Enterprise/Standard,4494.61,8737.82,98,Asia Pacific
+Singapore,2022,Hyperscale/AI,20579.13,17689.76,13,Asia Pacific
+Singapore,2023,Colocation,7000.48,9595.5,21,Asia Pacific
+Singapore,2023,Enterprise/Standard,4436.99,9059.75,98,Asia Pacific
+Singapore,2023,Hyperscale/AI,22959.64,20095.24,13,Asia Pacific
+Singapore,2024,Colocation,7853.68,10639.51,21,Asia Pacific
+Singapore,2024,Enterprise/Standard,4415.54,8906.93,98,Asia Pacific
+Singapore,2024,Hyperscale/AI,27889.62,24456.39,13,Asia Pacific
+Singapore,2025,Colocation,7805.31,11311.54,21,Asia Pacific
+Singapore,2025,Enterprise/Standard,4460.07,8884.76,98,Asia Pacific
+Singapore,2025,Hyperscale/AI,34201.33,30621.03,13,Asia Pacific
+South Africa,2019,Colocation,9437.64,8246.65,14,Middle East & Africa
+South Africa,2019,Enterprise/Standard,5647.71,10387.64,114,Middle East & Africa
+South Africa,2019,Hyperscale/AI,738.63,1752.81,2,Middle East & Africa
+South Africa,2020,Colocation,8144.69,7797.5,14,Middle East & Africa
+South Africa,2020,Enterprise/Standard,5668.41,10659.9,114,Middle East & Africa
+South Africa,2020,Hyperscale/AI,1232.29,2146.86,2,Middle East & Africa
+South Africa,2021,Colocation,9537.31,8575.37,14,Middle East & Africa
+South Africa,2021,Enterprise/Standard,5850.25,10710.87,114,Middle East & Africa
+South Africa,2021,Hyperscale/AI,1074.25,2135.55,2,Middle East & Africa
+South Africa,2022,Colocation,8383.45,8130.28,14,Middle East & Africa
+South Africa,2022,Enterprise/Standard,5629.87,10454.0,114,Middle East & Africa
+South Africa,2022,Hyperscale/AI,1147.09,2584.76,2,Middle East & Africa
+South Africa,2023,Colocation,10031.59,9653.83,14,Middle East & Africa
+South Africa,2023,Enterprise/Standard,5672.33,10852.91,114,Middle East & Africa
+South Africa,2023,Hyperscale/AI,1746.26,3856.41,2,Middle East & Africa
+South Africa,2024,Colocation,9258.68,9190.9,14,Middle East & Africa
+South Africa,2024,Enterprise/Standard,5754.25,10953.31,114,Middle East & Africa
+South Africa,2024,Hyperscale/AI,1509.63,3377.47,2,Middle East & Africa
+South Africa,2025,Colocation,11199.03,10458.62,14,Middle East & Africa
+South Africa,2025,Enterprise/Standard,5608.89,11117.39,114,Middle East & Africa
+South Africa,2025,Hyperscale/AI,2256.75,4642.33,2,Middle East & Africa
+South Korea,2019,Colocation,1544.13,1906.88,3,Asia Pacific
+South Korea,2019,Enterprise/Standard,2681.14,7000.87,79,Asia Pacific
+South Korea,2019,Hyperscale/AI,2063.98,1833.98,2,Asia Pacific
+South Korea,2020,Colocation,1566.49,2102.8,3,Asia Pacific
+South Korea,2020,Enterprise/Standard,2762.61,7332.24,79,Asia Pacific
+South Korea,2020,Hyperscale/AI,1825.46,1900.04,2,Asia Pacific
+South Korea,2021,Colocation,1432.9,1848.92,3,Asia Pacific
+South Korea,2021,Enterprise/Standard,2647.82,7002.9,79,Asia Pacific
+South Korea,2021,Hyperscale/AI,2657.22,2584.4,2,Asia Pacific
+South Korea,2022,Colocation,1583.91,2270.23,3,Asia Pacific
+South Korea,2022,Enterprise/Standard,2778.14,7428.47,79,Asia Pacific
+South Korea,2022,Hyperscale/AI,3364.14,3077.18,2,Asia Pacific
+South Korea,2023,Colocation,1356.32,1801.73,3,Asia Pacific
+South Korea,2023,Enterprise/Standard,2616.99,7114.92,79,Asia Pacific
+South Korea,2023,Hyperscale/AI,3760.26,3622.55,2,Asia Pacific
+South Korea,2024,Colocation,1918.15,2396.18,3,Asia Pacific
+South Korea,2024,Enterprise/Standard,2662.84,7255.67,79,Asia Pacific
+South Korea,2024,Hyperscale/AI,4407.36,3802.86,2,Asia Pacific
+South Korea,2025,Colocation,1541.93,2394.44,3,Asia Pacific
+South Korea,2025,Enterprise/Standard,2687.84,7270.49,79,Asia Pacific
+South Korea,2025,Hyperscale/AI,5040.58,4574.69,2,Asia Pacific
+Spain,2019,Colocation,7158.46,9309.58,19,Europe
+Spain,2019,Enterprise/Standard,7209.47,18176.55,199,Europe
+Spain,2019,Hyperscale/AI,1028.13,1491.83,3,Europe
+Spain,2020,Colocation,7635.97,9909.62,19,Europe
+Spain,2020,Enterprise/Standard,7177.47,18259.5,199,Europe
+Spain,2020,Hyperscale/AI,1311.27,1729.16,3,Europe
+Spain,2021,Colocation,7784.86,10058.39,19,Europe
+Spain,2021,Enterprise/Standard,7211.18,18322.29,199,Europe
+Spain,2021,Hyperscale/AI,1362.6,2195.8,3,Europe
+Spain,2022,Colocation,7141.87,10164.83,19,Europe
+Spain,2022,Enterprise/Standard,7087.8,18302.05,199,Europe
+Spain,2022,Hyperscale/AI,1672.52,2850.04,3,Europe
+Spain,2023,Colocation,8278.29,11361.86,19,Europe
+Spain,2023,Enterprise/Standard,7324.25,18859.88,199,Europe
+Spain,2023,Hyperscale/AI,1995.23,3222.72,3,Europe
+Spain,2024,Colocation,8491.63,11699.18,19,Europe
+Spain,2024,Enterprise/Standard,6988.04,18212.74,199,Europe
+Spain,2024,Hyperscale/AI,1934.74,3565.0,3,Europe
+Spain,2025,Colocation,8749.93,12026.31,19,Europe
+Spain,2025,Enterprise/Standard,7155.28,18809.04,199,Europe
+Spain,2025,Hyperscale/AI,3106.52,4651.35,3,Europe
+Sweden,2019,Colocation,3971.5,4121.13,12,Europe
+Sweden,2019,Enterprise/Standard,4721.53,11642.19,124,Europe
+Sweden,2019,Hyperscale/AI,6690.23,7328.36,9,Europe
+Sweden,2020,Colocation,4209.12,4387.92,12,Europe
+Sweden,2020,Enterprise/Standard,4942.23,11898.54,124,Europe
+Sweden,2020,Hyperscale/AI,7616.46,8885.51,9,Europe
+Sweden,2021,Colocation,4680.62,4931.64,12,Europe
+Sweden,2021,Enterprise/Standard,4739.32,11567.45,124,Europe
+Sweden,2021,Hyperscale/AI,8217.88,9673.86,9,Europe
+Sweden,2022,Colocation,4896.01,5027.36,12,Europe
+Sweden,2022,Enterprise/Standard,4929.7,11765.83,124,Europe
+Sweden,2022,Hyperscale/AI,10611.17,12733.34,9,Europe
+Sweden,2023,Colocation,4790.13,5053.6,12,Europe
+Sweden,2023,Enterprise/Standard,4861.49,11839.65,124,Europe
+Sweden,2023,Hyperscale/AI,12374.37,13778.61,9,Europe
+Sweden,2024,Colocation,4902.59,5159.69,12,Europe
+Sweden,2024,Enterprise/Standard,4904.07,11850.16,124,Europe
+Sweden,2024,Hyperscale/AI,14941.22,17060.6,9,Europe
+Sweden,2025,Colocation,5153.53,5544.22,12,Europe
+Sweden,2025,Enterprise/Standard,5079.27,12261.09,124,Europe
+Sweden,2025,Hyperscale/AI,15157.02,17675.9,9,Europe
+Switzerland,2019,Colocation,8203.49,7945.05,22,Europe
+Switzerland,2019,Enterprise/Standard,6600.06,13730.32,152,Europe
+Switzerland,2019,Hyperscale/AI,1638.0,1427.85,1,Europe
+Switzerland,2020,Colocation,8652.85,8188.87,22,Europe
+Switzerland,2020,Enterprise/Standard,6632.08,14110.65,152,Europe
+Switzerland,2020,Hyperscale/AI,1726.15,1539.49,1,Europe
+Switzerland,2021,Colocation,8752.25,8579.88,22,Europe
+Switzerland,2021,Enterprise/Standard,6420.39,13846.87,152,Europe
+Switzerland,2021,Hyperscale/AI,1611.49,1435.38,1,Europe
+Switzerland,2022,Colocation,9406.93,9078.22,22,Europe
+Switzerland,2022,Enterprise/Standard,6198.09,13820.66,152,Europe
+Switzerland,2022,Hyperscale/AI,1975.07,1761.45,1,Europe
+Switzerland,2023,Colocation,8593.09,9002.1,22,Europe
+Switzerland,2023,Enterprise/Standard,6251.27,14012.16,152,Europe
+Switzerland,2023,Hyperscale/AI,2718.67,2421.1,1,Europe
+Switzerland,2024,Colocation,9407.59,9631.61,22,Europe
+Switzerland,2024,Enterprise/Standard,6331.61,14073.79,152,Europe
+Switzerland,2024,Hyperscale/AI,3196.75,2880.71,1,Europe
+Switzerland,2025,Colocation,9673.3,9769.97,22,Europe
+Switzerland,2025,Enterprise/Standard,6452.28,14336.74,152,Europe
+Switzerland,2025,Hyperscale/AI,4420.0,4052.94,1,Europe
+Thailand,2019,Colocation,591.03,1832.63,5,Asia Pacific
+Thailand,2019,Enterprise/Standard,2403.0,4509.72,47,Asia Pacific
+Thailand,2020,Colocation,640.87,2089.49,5,Asia Pacific
+Thailand,2020,Enterprise/Standard,2471.98,4353.42,47,Asia Pacific
+Thailand,2021,Colocation,596.14,2007.22,5,Asia Pacific
+Thailand,2021,Enterprise/Standard,2326.56,4413.43,47,Asia Pacific
+Thailand,2022,Colocation,724.11,2267.73,5,Asia Pacific
+Thailand,2022,Enterprise/Standard,2387.16,4290.01,47,Asia Pacific
+Thailand,2023,Colocation,876.05,2603.29,5,Asia Pacific
+Thailand,2023,Enterprise/Standard,2410.07,4594.84,47,Asia Pacific
+Thailand,2024,Colocation,802.72,2356.28,5,Asia Pacific
+Thailand,2024,Enterprise/Standard,2305.2,4385.15,47,Asia Pacific
+Thailand,2025,Colocation,698.44,2252.09,5,Asia Pacific
+Thailand,2025,Enterprise/Standard,2407.78,4472.03,47,Asia Pacific
+United Kingdom,2019,Colocation,31841.16,40982.52,87,Europe
+United Kingdom,2019,Enterprise/Standard,25555.35,60927.74,654,Europe
+United Kingdom,2019,Hyperscale/AI,5965.86,4721.49,6,Europe
+United Kingdom,2020,Colocation,33302.08,43723.34,87,Europe
+United Kingdom,2020,Enterprise/Standard,25231.02,61285.54,654,Europe
+United Kingdom,2020,Hyperscale/AI,6843.08,5941.2,6,Europe
+United Kingdom,2021,Colocation,35078.69,45346.48,87,Europe
+United Kingdom,2021,Enterprise/Standard,25429.24,62208.27,654,Europe
+United Kingdom,2021,Hyperscale/AI,9114.08,7444.85,6,Europe
+United Kingdom,2022,Colocation,35055.5,46671.11,87,Europe
+United Kingdom,2022,Enterprise/Standard,25227.2,62261.51,654,Europe
+United Kingdom,2022,Hyperscale/AI,10436.07,9237.93,6,Europe
+United Kingdom,2023,Colocation,36549.71,48599.87,87,Europe
+United Kingdom,2023,Enterprise/Standard,25661.44,62331.96,654,Europe
+United Kingdom,2023,Hyperscale/AI,14091.75,11400.25,6,Europe
+United Kingdom,2024,Colocation,38440.9,51325.71,87,Europe
+United Kingdom,2024,Enterprise/Standard,24883.46,62435.59,654,Europe
+United Kingdom,2024,Hyperscale/AI,12883.68,11376.25,6,Europe
+United Kingdom,2025,Colocation,39439.17,52578.1,87,Europe
+United Kingdom,2025,Enterprise/Standard,24927.89,62818.04,654,Europe
+United Kingdom,2025,Hyperscale/AI,16757.76,14506.76,6,Europe
+United States,2019,Colocation,401419.37,488974.92,1055,North America
+United States,2019,Enterprise/Standard,281878.8,641329.12,6728,North America
+United States,2019,Hyperscale/AI,937810.23,784239.31,1035,North America
+United States,2020,Colocation,415428.01,509282.58,1055,North America
+United States,2020,Enterprise/Standard,279959.6,643356.01,6728,North America
+United States,2020,Hyperscale/AI,1084144.39,913083.46,1035,North America
+United States,2021,Colocation,424885.79,524246.84,1055,North America
+United States,2021,Enterprise/Standard,280414.32,647484.95,6728,North America
+United States,2021,Hyperscale/AI,1256774.97,1062105.79,1035,North America
+United States,2022,Colocation,442726.74,546781.4,1055,North America
+United States,2022,Enterprise/Standard,277123.62,646272.56,6728,North America
+United States,2022,Hyperscale/AI,1436795.63,1226603.14,1035,North America
+United States,2023,Colocation,460622.11,571604.89,1055,North America
+United States,2023,Enterprise/Standard,279032.97,653108.51,6728,North America
+United States,2023,Hyperscale/AI,1677084.25,1444030.16,1035,North America
+United States,2024,Colocation,468771.19,590377.04,1055,North America
+United States,2024,Enterprise/Standard,277432.44,652978.28,6728,North America
+United States,2024,Hyperscale/AI,1954350.2,1692889.24,1035,North America
+United States,2025,Colocation,489219.63,618519.53,1055,North America
+United States,2025,Enterprise/Standard,276146.88,656692.84,6728,North America
+United States,2025,Hyperscale/AI,2250680.92,1962452.7,1035,North America
